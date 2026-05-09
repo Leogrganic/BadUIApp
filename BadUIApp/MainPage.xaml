@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BadUIApp.MainPage"
+             BackgroundColor="White">
+
+    <!-- AbsoluteLayout omogućuje da kvadrati lete posvuda -->
+    <AbsoluteLayout x:Name="GlavniKontejner" BackgroundColor="White">
+        <VerticalStackLayout Padding="20" Spacing="10" AbsoluteLayout.LayoutBounds="0,0,1,1" AbsoluteLayout.LayoutFlags="All">
+
+            <Label Text="minimalizam + kaos" TextColor="Black" FontSize="12" />
+
+            <Button x:Name="BjeziGumb" Text="DODAJ KVADRATE" 
+                BackgroundColor="White" TextColor="Black" BorderWidth="1" BorderColor="Black"
+                Clicked="OnBadButtonClicked" />
+
+            <Slider x:Name="BrzinaSlider" Minimum="1" Maximum="100" Value="20" 
+                MinimumTrackColor="Black" ThumbColor="Black" />
+
+        </VerticalStackLayout>
+    </AbsoluteLayout>
+</ContentPage>
